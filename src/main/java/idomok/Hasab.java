@@ -23,4 +23,13 @@ public class Hasab extends FaIdom {
                 ", magassag=" + magassag +
                 '}';
     }
+
+    public int getA() {
+    }
+
+    public int getB() {
+    }
+
+    public int getM() {
+    }
 }

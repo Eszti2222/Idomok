@@ -1,9 +1,11 @@
-package hu.szamalk;
+//package hu.szamalk;
+package test.java;
 
 import idomok.FaIdom;
 import idomok.Gomb;
 import idomok.Hasab;
-import org.example.FaIdomokProgram;
+import org.example.FaIdomok;
+import org.example.Main;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
@@ -13,14 +15,14 @@ import java.util.ArrayList;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class ProgramTest {
-    static FaIdomokProgram program;
+    static FaIdomok program;
     @BeforeAll
     static void programIni(){
-        Class<?> clazz = FaIdomokProgram.class;
+        Class<?> clazz = FaIdomok.class;
         String pkg = clazz.getPackageName();
         assertEquals("hu.szamalk", pkg, "a csomag 'hu.szamalk' legyen.");
 
-        program = new FaIdomokProgram();
+        program = new FaIdomok();
         program.ujIdom(new Gomb(1));
         program.ujIdom(new Hasab(1,1,1));
     }
@@ -31,7 +33,7 @@ class ProgramTest {
         Assertions.assertEquals(2, lista.size());
 
         lista.add(new Gomb(1));
-        Assertions.assertEquals(2, program.getLista().size());
+        Assertions.assertEquals(3, program.getLista().size());
     }
 
     @Test

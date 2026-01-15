@@ -9,14 +9,10 @@ import java.util.List;
 
 public class FaIdomok {
 
-    private List<FaIdom> idomok;
+    private ArrayList<FaIdom> idomok;
 
     public FaIdomok() {
         idomok = new ArrayList<>();
-        idomok.add(new Gomb(3));
-        idomok.add(new Gomb(5));
-        idomok.add(new Hasab(2, 3, 4));
-        idomok.add(new Hasab(3, 3, 3));
     }
 
     public double osszSuly() {
@@ -57,6 +53,15 @@ public class FaIdomok {
         return max;
     }
 
+
+    public void ujIdom(FaIdom idom) {
+        idomok.add(idom);
+    }
+
+
+    public ArrayList<FaIdom> getLista() {
+        return idomok;
+    }
     public void run() {
         System.out.println("Összsúly: " + osszSuly());
         System.out.println("Gömbök összsúlya: " + osszGombSuly());
